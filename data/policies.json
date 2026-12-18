@@ -1,0 +1,702 @@
+[
+    {
+        "policy_id": "POL001",
+        "customer_id": "CUST001",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL002",
+        "customer_id": "CUST002",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL003",
+        "customer_id": "CUST003",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL004",
+        "customer_id": "CUST004",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL005",
+        "customer_id": "CUST005",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL006",
+        "customer_id": "CUST006",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL007",
+        "customer_id": "CUST007",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL008",
+        "customer_id": "CUST008",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL009",
+        "customer_id": "CUST009",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL010",
+        "customer_id": "CUST010",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL011",
+        "customer_id": "CUST011",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL012",
+        "customer_id": "CUST012",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL013",
+        "customer_id": "CUST013",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL014",
+        "customer_id": "CUST014",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL015",
+        "customer_id": "CUST015",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL016",
+        "customer_id": "CUST016",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL017",
+        "customer_id": "CUST017",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL018",
+        "customer_id": "CUST018",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL019",
+        "customer_id": "CUST019",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL020",
+        "customer_id": "CUST020",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL021",
+        "customer_id": "CUST021",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL022",
+        "customer_id": "CUST022",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL023",
+        "customer_id": "CUST023",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL024",
+        "customer_id": "CUST024",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL025",
+        "customer_id": "CUST025",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL026",
+        "customer_id": "CUST026",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL027",
+        "customer_id": "CUST027",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL028",
+        "customer_id": "CUST028",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL029",
+        "customer_id": "CUST029",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL030",
+        "customer_id": "CUST030",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL031",
+        "customer_id": "CUST031",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL032",
+        "customer_id": "CUST032",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL033",
+        "customer_id": "CUST033",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL034",
+        "customer_id": "CUST034",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL035",
+        "customer_id": "CUST035",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL036",
+        "customer_id": "CUST036",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL037",
+        "customer_id": "CUST037",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL038",
+        "customer_id": "CUST038",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL039",
+        "customer_id": "CUST039",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL040",
+        "customer_id": "CUST040",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL041",
+        "customer_id": "CUST041",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL042",
+        "customer_id": "CUST042",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL043",
+        "customer_id": "CUST043",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL044",
+        "customer_id": "CUST044",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL045",
+        "customer_id": "CUST045",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL046",
+        "customer_id": "CUST046",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL047",
+        "customer_id": "CUST047",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL048",
+        "customer_id": "CUST048",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL049",
+        "customer_id": "CUST049",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    },
+    {
+        "policy_id": "POL050",
+        "customer_id": "CUST050",
+        "policy_type": "Auto Insurance",
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "coverage_limit": 50000,
+        "deductible": 500,
+        "exclusions": [
+            "intoxication",
+            "intentional damage",
+            "unlicensed driving"
+        ]
+    }
+]

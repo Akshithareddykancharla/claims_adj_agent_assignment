@@ -1,0 +1,152 @@
+[
+    {
+        "claim_id": "CLM001",
+        "customer_id": "CUST001",
+        "policy_id": "POL001",
+        "incident_date": "2026-06-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 2500,
+        "incident_cause": "collision",
+        "documents": [
+            "claim_form",
+            "police_report",
+            "repair_estimate"
+        ]
+    },
+    {
+        "claim_id": "CLM002",
+        "customer_id": "CUST002",
+        "policy_id": "POL002",
+        "incident_date": "2026-06-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 3000,
+        "incident_cause": "collision",
+        "documents": [
+            "claim_form",
+            "police_report",
+            "repair_estimate"
+        ]
+    },
+    {
+        "claim_id": "CLM003",
+        "customer_id": "CUST003",
+        "policy_id": "POL003",
+        "incident_date": "2026-06-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 3500,
+        "incident_cause": "intoxication",
+        "documents": [
+            "claim_form",
+            "police_report",
+            "repair_estimate"
+        ]
+    },
+    {
+        "claim_id": "CLM004",
+        "customer_id": "CUST004",
+        "policy_id": "POL004",
+        "incident_date": "2026-06-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 4000,
+        "incident_cause": "collision",
+        "documents": [
+            "claim_form",
+            "police_report",
+            "repair_estimate"
+        ]
+    },
+    {
+        "claim_id": "CLM005",
+        "customer_id": "CUST005",
+        "policy_id": "POL005",
+        "incident_date": "2026-06-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 4500,
+        "incident_cause": "collision",
+        "documents": [
+            "claim_form"
+        ]
+    },
+    {
+        "claim_id": "CLM006",
+        "customer_id": "CUST006",
+        "policy_id": "POL006",
+        "incident_date": "2026-06-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 5000,
+        "incident_cause": "collision",
+        "documents": [
+            "claim_form",
+            "police_report",
+            "repair_estimate"
+        ]
+    },
+    {
+        "claim_id": "CLM007",
+        "customer_id": "CUST007",
+        "policy_id": "POL007",
+        "incident_date": "2026-06-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 5500,
+        "incident_cause": "collision",
+        "documents": [
+            "claim_form",
+            "police_report",
+            "repair_estimate"
+        ]
+    },
+    {
+        "claim_id": "CLM008",
+        "customer_id": "CUST008",
+        "policy_id": "POL008",
+        "incident_date": "2026-06-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 6000,
+        "incident_cause": "intoxication",
+        "documents": [
+            "claim_form",
+            "police_report",
+            "repair_estimate"
+        ]
+    },
+    {
+        "claim_id": "CLM009",
+        "customer_id": "CUST009",
+        "policy_id": "POL009",
+        "incident_date": "2026-06-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 6500,
+        "incident_cause": "collision",
+        "documents": [
+            "claim_form",
+            "police_report",
+            "repair_estimate"
+        ]
+    },
+    {
+        "claim_id": "CLM010",
+        "customer_id": "CUST010",
+        "policy_id": "POL010",
+        "incident_date": "2026-06-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 7000,
+        "incident_cause": "collision",
+        "documents": [
+            "claim_form"
+        ]
+    },
+    {
+        "claim_id": "CLM011",
+        "customer_id": "CUST011",
+        "policy_id": "POL011",
+        "incident_date": "2027-01-10",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 7500,
+        "incident_cause": "collision",
+        "documents": [
+            "claim_form",
+            "police_report",
+            "repair_estimate"
+        ]
+    }
+]

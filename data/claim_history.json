@@ -1,0 +1,416 @@
+[
+    {
+        "history_id": "HIST001",
+        "customer_id": "CUST001",
+        "policy_id": "POL001",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 1100,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST002",
+        "customer_id": "CUST002",
+        "policy_id": "POL002",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 1200,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST003",
+        "customer_id": "CUST003",
+        "policy_id": "POL003",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 1300,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST004",
+        "customer_id": "CUST004",
+        "policy_id": "POL004",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 1400,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST005",
+        "customer_id": "CUST005",
+        "policy_id": "POL005",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 1500,
+        "decision": "Denied"
+    },
+    {
+        "history_id": "HIST006",
+        "customer_id": "CUST006",
+        "policy_id": "POL006",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 1600,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST007",
+        "customer_id": "CUST007",
+        "policy_id": "POL007",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 1700,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST008",
+        "customer_id": "CUST008",
+        "policy_id": "POL008",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 1800,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST009",
+        "customer_id": "CUST009",
+        "policy_id": "POL009",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 1900,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST010",
+        "customer_id": "CUST010",
+        "policy_id": "POL010",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 2000,
+        "decision": "Denied"
+    },
+    {
+        "history_id": "HIST011",
+        "customer_id": "CUST011",
+        "policy_id": "POL011",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 2100,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST012",
+        "customer_id": "CUST012",
+        "policy_id": "POL012",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 2200,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST013",
+        "customer_id": "CUST013",
+        "policy_id": "POL013",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 2300,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST014",
+        "customer_id": "CUST014",
+        "policy_id": "POL014",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 2400,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST015",
+        "customer_id": "CUST015",
+        "policy_id": "POL015",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 2500,
+        "decision": "Denied"
+    },
+    {
+        "history_id": "HIST016",
+        "customer_id": "CUST016",
+        "policy_id": "POL016",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 2600,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST017",
+        "customer_id": "CUST017",
+        "policy_id": "POL017",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 2700,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST018",
+        "customer_id": "CUST018",
+        "policy_id": "POL018",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 2800,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST019",
+        "customer_id": "CUST019",
+        "policy_id": "POL019",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 2900,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST020",
+        "customer_id": "CUST020",
+        "policy_id": "POL020",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 3000,
+        "decision": "Denied"
+    },
+    {
+        "history_id": "HIST021",
+        "customer_id": "CUST021",
+        "policy_id": "POL021",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 3100,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST022",
+        "customer_id": "CUST022",
+        "policy_id": "POL022",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 3200,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST023",
+        "customer_id": "CUST023",
+        "policy_id": "POL023",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 3300,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST024",
+        "customer_id": "CUST024",
+        "policy_id": "POL024",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 3400,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST025",
+        "customer_id": "CUST025",
+        "policy_id": "POL025",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 3500,
+        "decision": "Denied"
+    },
+    {
+        "history_id": "HIST026",
+        "customer_id": "CUST026",
+        "policy_id": "POL026",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 3600,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST027",
+        "customer_id": "CUST027",
+        "policy_id": "POL027",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 3700,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST028",
+        "customer_id": "CUST028",
+        "policy_id": "POL028",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 3800,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST029",
+        "customer_id": "CUST029",
+        "policy_id": "POL029",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 3900,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST030",
+        "customer_id": "CUST030",
+        "policy_id": "POL030",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 4000,
+        "decision": "Denied"
+    },
+    {
+        "history_id": "HIST031",
+        "customer_id": "CUST031",
+        "policy_id": "POL031",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 4100,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST032",
+        "customer_id": "CUST032",
+        "policy_id": "POL032",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 4200,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST033",
+        "customer_id": "CUST033",
+        "policy_id": "POL033",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 4300,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST034",
+        "customer_id": "CUST034",
+        "policy_id": "POL034",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 4400,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST035",
+        "customer_id": "CUST035",
+        "policy_id": "POL035",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 4500,
+        "decision": "Denied"
+    },
+    {
+        "history_id": "HIST036",
+        "customer_id": "CUST036",
+        "policy_id": "POL036",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 4600,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST037",
+        "customer_id": "CUST037",
+        "policy_id": "POL037",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 4700,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST038",
+        "customer_id": "CUST038",
+        "policy_id": "POL038",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 4800,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST039",
+        "customer_id": "CUST039",
+        "policy_id": "POL039",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 4900,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST040",
+        "customer_id": "CUST040",
+        "policy_id": "POL040",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 5000,
+        "decision": "Denied"
+    },
+    {
+        "history_id": "HIST041",
+        "customer_id": "CUST041",
+        "policy_id": "POL041",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 5100,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST042",
+        "customer_id": "CUST042",
+        "policy_id": "POL042",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 5200,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST043",
+        "customer_id": "CUST043",
+        "policy_id": "POL043",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 5300,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST044",
+        "customer_id": "CUST044",
+        "policy_id": "POL044",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 5400,
+        "decision": "Approved"
+    },
+    {
+        "history_id": "HIST045",
+        "customer_id": "CUST045",
+        "policy_id": "POL045",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 5500,
+        "decision": "Denied"
+    },
+    {
+        "history_id": "HIST046",
+        "customer_id": "CUST046",
+        "policy_id": "POL046",
+        "incident_date": "2026-03-15",
+        "claim_type": "Vehicle Damage",
+        "claim_amount": 5600,
+        "decision": "Approved"
+    }
+]

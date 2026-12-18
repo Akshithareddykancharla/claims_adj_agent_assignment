@@ -1,0 +1,57 @@
+[
+    {
+        "claim_id": "CLM001",
+        "decision": "Approved",
+        "reason": "Valid policy and required documents available"
+    },
+    {
+        "claim_id": "CLM002",
+        "decision": "Approved",
+        "reason": "Valid policy and required documents available"
+    },
+    {
+        "claim_id": "CLM003",
+        "decision": "Denied",
+        "reason": "Incident falls under policy exclusion"
+    },
+    {
+        "claim_id": "CLM004",
+        "decision": "Approved",
+        "reason": "Valid policy and required documents available"
+    },
+    {
+        "claim_id": "CLM005",
+        "decision": "Pending",
+        "reason": "Required documents are missing"
+    },
+    {
+        "claim_id": "CLM006",
+        "decision": "Approved",
+        "reason": "Valid policy and required documents available"
+    },
+    {
+        "claim_id": "CLM007",
+        "decision": "Approved",
+        "reason": "Valid policy and required documents available"
+    },
+    {
+        "claim_id": "CLM008",
+        "decision": "Denied",
+        "reason": "Incident falls under policy exclusion"
+    },
+    {
+        "claim_id": "CLM009",
+        "decision": "Approved",
+        "reason": "Valid policy and required documents available"
+    },
+    {
+        "claim_id": "CLM010",
+        "decision": "Pending",
+        "reason": "Required documents are missing"
+    },
+    {
+        "claim_id": "CLM011",
+        "decision": "Denied",
+        "reason": "Incident occurred outside policy period"
+    }
+]

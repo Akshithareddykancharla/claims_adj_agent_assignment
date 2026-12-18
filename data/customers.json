@@ -1,0 +1,252 @@
+[
+    {
+        "customer_id": "CUST001",
+        "name": "Sample Customer 1",
+        "policy_id": "POL001"
+    },
+    {
+        "customer_id": "CUST002",
+        "name": "Sample Customer 2",
+        "policy_id": "POL002"
+    },
+    {
+        "customer_id": "CUST003",
+        "name": "Sample Customer 3",
+        "policy_id": "POL003"
+    },
+    {
+        "customer_id": "CUST004",
+        "name": "Sample Customer 4",
+        "policy_id": "POL004"
+    },
+    {
+        "customer_id": "CUST005",
+        "name": "Sample Customer 5",
+        "policy_id": "POL005"
+    },
+    {
+        "customer_id": "CUST006",
+        "name": "Sample Customer 6",
+        "policy_id": "POL006"
+    },
+    {
+        "customer_id": "CUST007",
+        "name": "Sample Customer 7",
+        "policy_id": "POL007"
+    },
+    {
+        "customer_id": "CUST008",
+        "name": "Sample Customer 8",
+        "policy_id": "POL008"
+    },
+    {
+        "customer_id": "CUST009",
+        "name": "Sample Customer 9",
+        "policy_id": "POL009"
+    },
+    {
+        "customer_id": "CUST010",
+        "name": "Sample Customer 10",
+        "policy_id": "POL010"
+    },
+    {
+        "customer_id": "CUST011",
+        "name": "Sample Customer 11",
+        "policy_id": "POL011"
+    },
+    {
+        "customer_id": "CUST012",
+        "name": "Sample Customer 12",
+        "policy_id": "POL012"
+    },
+    {
+        "customer_id": "CUST013",
+        "name": "Sample Customer 13",
+        "policy_id": "POL013"
+    },
+    {
+        "customer_id": "CUST014",
+        "name": "Sample Customer 14",
+        "policy_id": "POL014"
+    },
+    {
+        "customer_id": "CUST015",
+        "name": "Sample Customer 15",
+        "policy_id": "POL015"
+    },
+    {
+        "customer_id": "CUST016",
+        "name": "Sample Customer 16",
+        "policy_id": "POL016"
+    },
+    {
+        "customer_id": "CUST017",
+        "name": "Sample Customer 17",
+        "policy_id": "POL017"
+    },
+    {
+        "customer_id": "CUST018",
+        "name": "Sample Customer 18",
+        "policy_id": "POL018"
+    },
+    {
+        "customer_id": "CUST019",
+        "name": "Sample Customer 19",
+        "policy_id": "POL019"
+    },
+    {
+        "customer_id": "CUST020",
+        "name": "Sample Customer 20",
+        "policy_id": "POL020"
+    },
+    {
+        "customer_id": "CUST021",
+        "name": "Sample Customer 21",
+        "policy_id": "POL021"
+    },
+    {
+        "customer_id": "CUST022",
+        "name": "Sample Customer 22",
+        "policy_id": "POL022"
+    },
+    {
+        "customer_id": "CUST023",
+        "name": "Sample Customer 23",
+        "policy_id": "POL023"
+    },
+    {
+        "customer_id": "CUST024",
+        "name": "Sample Customer 24",
+        "policy_id": "POL024"
+    },
+    {
+        "customer_id": "CUST025",
+        "name": "Sample Customer 25",
+        "policy_id": "POL025"
+    },
+    {
+        "customer_id": "CUST026",
+        "name": "Sample Customer 26",
+        "policy_id": "POL026"
+    },
+    {
+        "customer_id": "CUST027",
+        "name": "Sample Customer 27",
+        "policy_id": "POL027"
+    },
+    {
+        "customer_id": "CUST028",
+        "name": "Sample Customer 28",
+        "policy_id": "POL028"
+    },
+    {
+        "customer_id": "CUST029",
+        "name": "Sample Customer 29",
+        "policy_id": "POL029"
+    },
+    {
+        "customer_id": "CUST030",
+        "name": "Sample Customer 30",
+        "policy_id": "POL030"
+    },
+    {
+        "customer_id": "CUST031",
+        "name": "Sample Customer 31",
+        "policy_id": "POL031"
+    },
+    {
+        "customer_id": "CUST032",
+        "name": "Sample Customer 32",
+        "policy_id": "POL032"
+    },
+    {
+        "customer_id": "CUST033",
+        "name": "Sample Customer 33",
+        "policy_id": "POL033"
+    },
+    {
+        "customer_id": "CUST034",
+        "name": "Sample Customer 34",
+        "policy_id": "POL034"
+    },
+    {
+        "customer_id": "CUST035",
+        "name": "Sample Customer 35",
+        "policy_id": "POL035"
+    },
+    {
+        "customer_id": "CUST036",
+        "name": "Sample Customer 36",
+        "policy_id": "POL036"
+    },
+    {
+        "customer_id": "CUST037",
+        "name": "Sample Customer 37",
+        "policy_id": "POL037"
+    },
+    {
+        "customer_id": "CUST038",
+        "name": "Sample Customer 38",
+        "policy_id": "POL038"
+    },
+    {
+        "customer_id": "CUST039",
+        "name": "Sample Customer 39",
+        "policy_id": "POL039"
+    },
+    {
+        "customer_id": "CUST040",
+        "name": "Sample Customer 40",
+        "policy_id": "POL040"
+    },
+    {
+        "customer_id": "CUST041",
+        "name": "Sample Customer 41",
+        "policy_id": "POL041"
+    },
+    {
+        "customer_id": "CUST042",
+        "name": "Sample Customer 42",
+        "policy_id": "POL042"
+    },
+    {
+        "customer_id": "CUST043",
+        "name": "Sample Customer 43",
+        "policy_id": "POL043"
+    },
+    {
+        "customer_id": "CUST044",
+        "name": "Sample Customer 44",
+        "policy_id": "POL044"
+    },
+    {
+        "customer_id": "CUST045",
+        "name": "Sample Customer 45",
+        "policy_id": "POL045"
+    },
+    {
+        "customer_id": "CUST046",
+        "name": "Sample Customer 46",
+        "policy_id": "POL046"
+    },
+    {
+        "customer_id": "CUST047",
+        "name": "Sample Customer 47",
+        "policy_id": "POL047"
+    },
+    {
+        "customer_id": "CUST048",
+        "name": "Sample Customer 48",
+        "policy_id": "POL048"
+    },
+    {
+        "customer_id": "CUST049",
+        "name": "Sample Customer 49",
+        "policy_id": "POL049"
+    },
+    {
+        "customer_id": "CUST050",
+        "name": "Sample Customer 50",
+        "policy_id": "POL050"
+    }
+]
