@@ -94,3 +94,73 @@ Expected outcome: 13/13 automated validation checks passed.
 - Implement decision-support rules.
 - Evaluate proposed decisions against the answer key.
 - Add human review and audit logging.
+
+
+---
+
+## Week 2 - Tool Development
+
+### Objective
+
+Develop reusable Python tools to retrieve insurance
+claims, customer information, policy coverage,
+exclusions, claim history and submitted documents
+from SQLite.
+
+### Implemented Tools
+
+| Tool | Description |
+|---|---|
+| get_claim | Retrieves claim details |
+| get_customer | Retrieves customer information |
+| get_policy | Retrieves insurance policy details |
+| get_policy_exclusions | Retrieves policy exclusions |
+| get_claim_history | Retrieves previous customer claims |
+| get_claim_documents | Retrieves submitted claim documents |
+
+### New Files
+
+- tools.py - Contains reusable database retrieval functions
+- tool_definitions.py - Defines function-calling JSON schemas
+- test_tools.py - Validates tool functionality
+
+### Execution
+
+```bash
+python generate_data.py
+python load_claims.py
+python test_tools.py
+python tool_definitions.py
+```
+
+### Test Results
+
+| Test | Result |
+|---|---|
+| Get Claim | PASSED |
+| Get Customer | PASSED |
+| Get Policy | PASSED |
+| Get Exclusions | PASSED |
+| Get Claim History | PASSED |
+| Get Documents | PASSED |
+| Invalid Claim | PASSED |
+
+- Total tools implemented: 6
+- Tests passed: 7/7
+
+### Security and Data Integrity
+
+- Parameterised SQL queries
+- Read-only database access for tools
+- Normalised relational database structure
+- Separate evaluation database
+- No access to expected decisions from runtime tools
+
+### Scope
+
+This project uses synthetic insurance data for educational
+purposes. The current phase focuses on developing and
+testing reusable tools.
+
+LLM integration, automated claim decisions and agent
+orchestration are reserved for future development.
