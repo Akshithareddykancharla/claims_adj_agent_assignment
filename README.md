@@ -174,3 +174,17 @@ python ingestion\load_evaluation.py
 python -m tests.test_tools
 python -m tests.validate_database
 python tools\tools_definations.py
+---
+
+## Updated Project Organization
+
+The project is organized as follows:
+
+```text
+data/
+ingestion/
+tools/
+tests/
+claims.db
+answer_key.db
+README.md
