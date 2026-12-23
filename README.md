@@ -164,3 +164,13 @@ testing reusable tools.
 
 LLM integration, automated claim decisions and agent
 orchestration are reserved for future development.
+
+## Current Organized Project Commands
+
+```powershell
+python ingestion\generate_data.py
+python ingestion\load_claims.py
+python ingestion\load_evaluation.py
+python -m tests.test_tools
+python -m tests.validate_database
+python tools\tools_definations.py

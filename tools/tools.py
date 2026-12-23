@@ -1,7 +1,7 @@
 import sqlite3
 from pathlib import Path
 
-DB_PATH = Path(__file__).parent / "claims.db"
+DB_PATH = Path(__file__).parent.parent / "claims.db"
 
 
 def get_claim(claim_id: str):
